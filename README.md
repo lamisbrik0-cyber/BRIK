@@ -1,2 +1,2 @@
 # BRIK
-Ceci est une modification faite en ligne sur GitHub
+Ceci est une modification faite en ligne sur GitHubb
